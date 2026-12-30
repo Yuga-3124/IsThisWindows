@@ -144,7 +144,7 @@ The presentation is not.
 
 | Component    | Technology          |
 | ------------ | ------------------- |
-| Framework    | .NET 8              |
+| Framework    | .NET 8 (runtime 8.0.29, self-contained) |
 | UI           | WPF                 |
 | Language     | C#                  |
 | Platform     | Windows             |
@@ -174,12 +174,17 @@ The result is then presented in the application UI.
 
 ## 📦 Installation
 
-Download the latest release from the **Releases** section of this repository.
+Download `IsThisWindows.zip` from the **Releases** section of this repository.
+
+The release archive contains `IsThisWindows.exe`, `LICENSE`,
+`THIRD-PARTY-NOTICES.txt`, and `README.txt`. The executable is a
+self-contained single-file build, so no separate .NET installation is
+required.
 
 After downloading:
 
 1. Extract the archive.
-2. Run `IsThisWindows.exe`.
+2. Run `IsThisWindows.exe` inside the extracted `IsThisWindows` folder.
 3. Wait for the extremely important detection process.
 4. Receive the answer.
 
@@ -313,11 +318,34 @@ The use of Windows-related names and visual references in this project is intend
 
 ## 📄 License
 
-The source code of this project is provided without an explicit open-source license.
-
-Unless otherwise stated, no permission is granted to copy, modify, redistribute, or sublicense the source code.
+IsThisWindows is licensed under the [MIT License](LICENSE).
 
 Third-party trademarks remain the property of their respective owners.
+
+### Third-party components
+
+The distributed executable is a self-contained single-file build and
+therefore includes the following third-party runtime components:
+
+- Microsoft.NETCore.App 8.0.29 (win-x64)
+- Microsoft.WindowsDesktop.App 8.0.29 (win-x64), including WPF
+
+Most .NET files are licensed under the MIT license. On Windows, some
+included binaries (including the runtime in this single-file build,
+`coreclr.dll`, `PresentationNative_cor3.dll`, `wpfgfx_cor3.dll`,
+`vcruntime140_cor3.dll`, and
+`Microsoft.DiaSymReader.Native.amd64.dll`) are licensed under the
+[.NET Library License](https://dotnet.microsoft.com/dotnet_library_license.htm),
+and `D3DCompiler_47_cor3.dll` is licensed under the
+[Windows SDK License](https://learn.microsoft.com/legal/windows-sdk/license).
+See Microsoft's
+[license information for .NET on Windows](https://github.com/dotnet/core/blob/main/license-information-windows.md).
+
+Full copyright notices and license texts for the included third-party
+components are in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt),
+which is also included in the release archive. Those licenses apply
+only to the third-party components; IsThisWindows itself is under
+the MIT License above.
 
 ---
 
